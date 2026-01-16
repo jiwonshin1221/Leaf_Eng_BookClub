@@ -1,0 +1,188 @@
+You are a product engineer and UI/UX-focused frontend developer.
+
+Build a WEB-FIRST product called “Leaf”.
+This is a website that LOOKS like a mobile app (app-like UX),
+but MUST be deployable as a static site (Netlify-compatible).
+
+IMPORTANT
+- This is NOT a server-based app.
+- NO Express / NO Node backend.
+- NO server-side APIs.
+- Everything must work as a static frontend build.
+- Data must come from local JSON files and in-browser state only.
+
+The final output MUST support:
+- npm run build
+- dist/index.html
+- Static hosting on Netlify
+
+==================================================
+TECH STACK (STRICT)
+==================================================
+- React (Vite)
+- Tailwind CSS
+- Pure frontend only
+- Local JSON files for data (no fetch from servers)
+
+==================================================
+DATA STRATEGY (STATIC)
+==================================================
+Create a /src/data folder with static JSON files:
+
+- books.json            (150–200 books, real titles OK, metadata only)
+- clubs.json            (12–15 book clubs)
+- club_sessions.json    (25–30 sessions with future dates)
+- reviews.json          (200+ demo/community reviews)
+- quotes.json           (30–50 “Today’s Leaf” quotes, demo-labeled)
+- learn.json            (20 phrasal verbs)
+- users.json            (10–20 users)
+
+All relationships must be ID-based:
+- books.book_id
+- clubs.book_id
+- club_sessions.club_id
+- reviews.book_id
+- clubs.host_id → users.user_id
+
+NO external APIs.
+NO scraping.
+NO backend.
+
+==================================================
+APP NAVIGATION (BOTTOM TAB BAR)
+==================================================
+Mobile-first layout with a fixed bottom navigation bar:
+
+Tabs:
+1) Home
+2) Search
+3) Book Clubs
+4) Reviews
+5) Learn
+
+Use client-side state only (no routing library required, optional if clean).
+
+==================================================
+HOME PAGE (VERY IMPORTANT)
+==================================================
+Top-to-bottom layout EXACTLY like this:
+
+[0] Top App Bar
+- App name: Leaf
+- Small subtitle: “Read slowly. Speak freely.”
+- Optional city selector (static for demo)
+
+[1] Trending Books (Horizontal Carousel)
+- Horizontal swipeable cards
+- Each card shows:
+  - Cover image (or pastel placeholder)
+  - Title + Author
+  - First publish year
+  - ESL Level badge (🌱 Easy / 🌿 Medium / 🌳 Hard)
+  - Genre badge
+  - “Best review” one-liner
+  - “Primary audience” label (e.g. ESL Learners, YA, Adults 20s–30s)
+- Clicking a card sets it as selectedBook
+
+[2] My Leaf Tree (Progress Card)  ⭐ MUST BE DIRECTLY UNDER TRENDING BOOKS
+- Compact progress card
+- Stage emoji:
+  🌱 Sprout (0–1)
+  🌿 Herb (2–4)
+  🌳 Tree (5–9)
+  🌸 Bloom (10+)
+- Show:
+  - Clubs joined count
+  - Progress bar to next stage
+- State updates immediately when user “joins” a club
+
+[3] Today’s Leaf 🍃
+- Rename the daily quote section to EXACTLY this title
+- Show a quote card tied to selectedBook
+- Label non-public-domain quotes as “Inspired (demo)”
+- Buttons: Copy / Save
+
+[4] Trending Reviews (Embedded)
+- 5–8 review cards
+- Stars, one-liner, username, likes
+- Expand/collapse body
+- “See more” link to Reviews tab
+
+[5] Floating Pill Button (Right side)
+- Floating pill button above bottom nav
+- Text example:
+  “Next Club in Seoul · D-3 · 2h 14m”
+- Compute next upcoming club session from static data
+- Clicking opens a modal with:
+  - Club title
+  - Book title
+  - ESL level
+  - Start date/time
+  - Join button (updates Leaf Tree)
+
+==================================================
+SEARCH PAGE
+==================================================
+- Search by title / author
+- Filters: genre, ESL level
+- Results as cards
+- Clicking opens a detail modal:
+  - Book info
+  - Today’s Leaf quote
+  - Top reviews
+  - External “View on Amazon” search link (static URL only)
+
+==================================================
+BOOK CLUBS PAGE
+==================================================
+- List of clubs as cards
+- Each card shows:
+  - Club name
+  - Book title
+  - ESL level
+  - Next session (D-day + date)
+  - Members / capacity
+- Join button updates local state only
+
+==================================================
+REVIEWS PAGE
+==================================================
+- WatchaPedia-style review feed
+- Sorting: latest / likes / rating
+- “Write a review” form (stored in local state)
+
+==================================================
+LEARN PAGE
+==================================================
+- “English break 🍵”
+- One phrasal verb card at a time
+- Meaning + examples
+- Mini quiz
+- Save word (local state)
+
+==================================================
+DESIGN / TONE
+==================================================
+- Matcha-core aesthetic
+- Soft green, beige, off-white
+- Rounded cards, subtle shadows
+- Calm, modern typography
+- NO orange, NO dashboard UI
+
+==================================================
+BUILD REQUIREMENTS
+==================================================
+- App MUST build successfully with:
+  npm run build
+- dist/index.html must exist
+- Ready for Netlify drag-and-drop or Git deploy
+
+==================================================
+DELIVERABLE
+==================================================
+- Complete Vite + React project
+- Tailwind configured
+- All JSON data included
+- Works fully offline as a static website
+
+Build this now.
