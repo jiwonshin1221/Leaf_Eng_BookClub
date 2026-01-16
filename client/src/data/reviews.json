@@ -1,0 +1,29 @@
+[
+  {
+    "review_id": "r1",
+    "book_id": "b1",
+    "user_id": "u2",
+    "rating": 5,
+    "content": "This book completely changed my perspective on life choices. Highly recommend for anyone feeling stuck.",
+    "likes": 42,
+    "date": "2025-12-10"
+  },
+  {
+    "review_id": "r2",
+    "book_id": "b3",
+    "user_id": "u1",
+    "rating": 4,
+    "content": "A bit slow in the middle, but the ending was worth it. The historical context is fascinating.",
+    "likes": 15,
+    "date": "2026-01-05"
+  },
+  {
+    "review_id": "r3",
+    "book_id": "b4",
+    "user_id": "u4",
+    "rating": 5,
+    "content": "Short, punchy, and emotional. Great for ESL learners too because the language is direct.",
+    "likes": 89,
+    "date": "2026-01-12"
+  }
+]

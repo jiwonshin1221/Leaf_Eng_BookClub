@@ -1,0 +1,20 @@
+[
+  {
+    "session_id": "s1",
+    "club_id": "c1",
+    "date": "2026-02-15T19:00:00",
+    "topic": "Chapters 1-10 Discussion"
+  },
+  {
+    "session_id": "s2",
+    "club_id": "c2",
+    "date": "2026-01-20T10:00:00",
+    "topic": "Building Better Habits"
+  },
+  {
+    "session_id": "s3",
+    "club_id": "c3",
+    "date": "2026-01-25T14:00:00",
+    "topic": "Character Analysis: Yunjae"
+  }
+]

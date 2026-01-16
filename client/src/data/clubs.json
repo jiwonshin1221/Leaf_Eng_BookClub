@@ -1,0 +1,32 @@
+[
+  {
+    "club_id": "c1",
+    "book_id": "b1",
+    "name": "Midnight Readers",
+    "host_id": "u1",
+    "members": 12,
+    "capacity": 15,
+    "level": "🌿 Medium",
+    "next_session_date": "2026-02-15T19:00:00"
+  },
+  {
+    "club_id": "c2",
+    "book_id": "b2",
+    "name": "Habit Builders",
+    "host_id": "u2",
+    "members": 28,
+    "capacity": 30,
+    "level": "🌱 Easy",
+    "next_session_date": "2026-01-20T10:00:00"
+  },
+  {
+    "club_id": "c3",
+    "book_id": "b4",
+    "name": "Almond Discussion",
+    "host_id": "u3",
+    "members": 5,
+    "capacity": 10,
+    "level": "🌱 Easy",
+    "next_session_date": "2026-01-25T14:00:00"
+  }
+]

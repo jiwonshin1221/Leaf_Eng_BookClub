@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "u1",
+    "name": "Sarah J.",
+    "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "user_id": "u2",
+    "name": "Mike Chen",
+    "avatar": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "user_id": "u3",
+    "name": "Elena R.",
+    "avatar": "https://randomuser.me/api/portraits/women/68.jpg"
+  },
+  {
+    "user_id": "u4",
+    "name": "David Kim",
+    "avatar": "https://randomuser.me/api/portraits/men/85.jpg"
+  }
+]

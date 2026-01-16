@@ -1,0 +1,57 @@
+[
+  {
+    "book_id": "b1",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "year": 2020,
+    "cover": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+    "level": "🌿 Medium",
+    "genre": "Fiction",
+    "best_review": "A comforting hug of a book about regrets.",
+    "audience": "Adults 20s–30s"
+  },
+  {
+    "book_id": "b2",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018,
+    "cover": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800",
+    "level": "🌱 Easy",
+    "genre": "Self-help",
+    "best_review": "Practical and life-changing.",
+    "audience": "Everyone"
+  },
+  {
+    "book_id": "b3",
+    "title": "Pachinko",
+    "author": "Min Jin Lee",
+    "year": 2017,
+    "cover": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=800",
+    "level": "🌳 Hard",
+    "genre": "Historical Fiction",
+    "best_review": "An epic saga that spans generations.",
+    "audience": "Adults"
+  },
+  {
+    "book_id": "b4",
+    "title": "Almond",
+    "author": "Won-pyung Sohn",
+    "year": 2017,
+    "cover": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=800",
+    "level": "🌱 Easy",
+    "genre": "YA Fiction",
+    "best_review": "Heartbreakingly beautiful and unique.",
+    "audience": "YA / Adults"
+  },
+  {
+    "book_id": "b5",
+    "title": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "year": 2021,
+    "cover": "https://images.unsplash.com/photo-1629196911514-cfd8d628b24e?auto=format&fit=crop&q=80&w=800",
+    "level": "🌿 Medium",
+    "genre": "Sci-Fi",
+    "best_review": "A quiet, devastating look at humanity.",
+    "audience": "Adults"
+  }
+]

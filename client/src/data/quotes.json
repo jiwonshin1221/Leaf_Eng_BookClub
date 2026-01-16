@@ -1,0 +1,20 @@
+[
+  {
+    "quote_id": "q1",
+    "book_id": "b1",
+    "text": "The only way to learn is to live.",
+    "is_public_domain": false
+  },
+  {
+    "quote_id": "q2",
+    "book_id": "b2",
+    "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "is_public_domain": false
+  },
+  {
+    "quote_id": "q3",
+    "book_id": "b3",
+    "text": "History has failed us, but no matter.",
+    "is_public_domain": false
+  }
+]

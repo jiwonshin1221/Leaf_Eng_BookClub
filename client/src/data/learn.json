@@ -1,0 +1,26 @@
+[
+  {
+    "id": "l1",
+    "verb": "Look forward to",
+    "meaning": "To feel excited about something that is going to happen.",
+    "example": "I look forward to meeting you.",
+    "quiz_question": "Which sentence is correct?",
+    "quiz_options": [
+      "I look forward to see you.",
+      "I look forward to seeing you."
+    ],
+    "correct_option_index": 1
+  },
+  {
+    "id": "l2",
+    "verb": "Run into",
+    "meaning": "To meet someone by chance.",
+    "example": "I ran into my old teacher at the supermarket.",
+    "quiz_question": "What does 'run into' mean here?",
+    "quiz_options": [
+      "To hit someone with a car.",
+      "To meet unexpectedly."
+    ],
+    "correct_option_index": 1
+  }
+]
